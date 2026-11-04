@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — MUNI</title>
+  <meta name="description" content="Search and filter MUNI coffee, tea and pastries. Customize your drink and add it to your basket.">
+  <meta name="theme-color" content="#fbf5ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..750&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('muni.theme');if(t)d.dataset.theme=t;var s=localStorage.getItem('muni.text');if(s)d.dataset.text=s;}catch(e){}})();
+  </script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="MUNI, home"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h18v7a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8v-7z"/><path d="M23 14h2a3.5 3.5 0 0 1 0 7h-2.5"/><path d="M11 3c-1.5 2 1.5 3 0 5M16 3c-1.5 2 1.5 3 0 5"/></svg><span>MUNI</span></a>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul><li><a href="menu.html" aria-current="page">Menu</a></li><li><a href="our-story.html">Our story</a></li><li><a href="rewards.html">Rewards</a></li></ul>
+      <div class="nav-actions">
+        <a class="btn btn--ghost" href="sign-in.html" data-auth-link>Sign in</a>
+        <a class="btn" href="menu.html">Order now</a>
+      </div>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Evening mode"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+      <a class="icon-btn" href="basket.html" aria-label="Basket, 0 items" data-basket-link><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="basket-count" data-cart-count data-zero="true" aria-hidden="true">0</span></a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="icon-open"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="icon-close"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button>
+    </div>
+  </div>
+</header>
+  <main id="main" tabindex="-1">
+
+<section class="hero" style="padding-bottom:1.5rem">
+  <div class="container">
+    <span class="eyebrow">Fresh today</span>
+    <h1>Our menu</h1>
+    <p class="lede">Find your next favorite drink. Search for coffee, tea, or food.</p>
+    <form class="card form" role="search" aria-label="Search and filter the menu" data-menu-filters novalidate>
+      <div class="field search"><label class="sr-only" for="menu-q">Search the menu</label><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="input" id="menu-q" type="search" placeholder="Search for a drink or pastry" autocomplete="off"></div>
+      <div class="field"><span class="label" id="cat-label">Show</span>
+        <div class="cluster" role="group" aria-labelledby="cat-label" data-cat-chips>
+          <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-cat="coffee" aria-pressed="false">Coffee</button>
+          <button type="button" class="chip" data-cat="tea" aria-pressed="false">Tea</button>
+          <button type="button" class="chip" data-cat="pastry" aria-pressed="false">Pastries</button>
+        </div></div>
+      <div class="field"><span class="label" id="diet-label">Dietary needs</span>
+        <div class="cluster" role="group" aria-labelledby="diet-label" data-diet-chips>
+          <button type="button" class="chip" data-diet="vegan" aria-pressed="false">Vegan</button>
+          <button type="button" class="chip" data-diet="dairy-free" aria-pressed="false">Dairy-free</button>
+          <button type="button" class="chip" data-diet="gluten-free" aria-pressed="false">Gluten-free</button>
+          <button type="button" class="chip" data-diet="low-sugar" aria-pressed="false">Low sugar</button>
+        </div></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1.5rem" aria-label="Menu items">
+  <div class="container">
+    <h2 class="sr-only">Drinks and pastries</h2>
+    <p class="muted" role="status" aria-live="polite" data-menu-count></p>
+    <div class="grid grid--products" data-products="menu"></div>
+    <div class="card empty" hidden data-menu-empty>
+      <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><h2 style="font-size:1.5rem">Nothing matches that just yet</h2>
+      <p class="muted">Try a different word, or clear your filters.</p>
+      <button class="btn" type="button" data-clear-filters>Clear filters</button>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="feat-h">
+  <div class="container split">
+    <div>
+      <span class="eyebrow">Featured</span>
+      <h2 id="feat-h">The MUNI signature cortado</h2>
+      <p class="lede">Equal parts espresso and warm milk. A small drink with a big flavor. Our most ordered coffee.</p>
+      <ul class="icon-list" style="margin-bottom:1.5rem">
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Double shot of our house espresso</li>
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Steamed milk with a thin foam</li>
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Served in a 4 oz glass</li>
+      </ul>
+      <div class="cluster"><button class="btn" type="button" data-quick-add="cortado">Order</button><button class="btn btn--secondary" type="button" data-customize="cortado">Customize</button></div>
+    </div>
+    <div class="hero-art" style="max-width:26rem"><span data-icon="hot" data-big role="img" aria-label="Illustration of a cortado in a glass" style="display:contents"></span></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cust-h">
+  <div class="container grid grid--3">
+    <div class="card card--stitch reveal"><span class="step-num" aria-hidden="true">1</span><h2 id="cust-h" style="font-size:1.5rem">Make every drink your own</h2><p class="muted">Choose your size, milk, and sweetness. Add an extra shot of espresso or a flavor syrup. Every drink card has a Customize button.</p></div>
+    <div class="card card--stitch reveal"><span class="step-num" aria-hidden="true">2</span><h2 style="font-size:1.5rem">Find exactly what you want</h2><p class="muted">Use the search bar to find a drink by name. Filter by dietary needs like vegan, gluten-free, dairy-free, or low sugar. The grid updates instantly.</p></div>
+    <div class="card card--stitch reveal"><span class="step-num" aria-hidden="true">3</span><h2 style="font-size:1.5rem">Pickup or delivery</h2><p class="muted">Order ahead and skip the line. We deliver too. Choose a store for pickup or enter your address for delivery. Your basket is saved as you shop.</p><div class="cluster"><a class="btn btn--small" href="basket.html">Basket</a><a class="btn btn--secondary btn--small" href="basket.html#checkout">Checkout</a></div></div>
+  </div>
+</section>
+
+<section class="section section--band reveal" aria-labelledby="mrew-h">
+  <div class="container split">
+    <div><span class="eyebrow">Rewards</span><h2 id="mrew-h">Earn points with every order</h2><p class="lede">Join MUNI Rewards and get your first free drink after 100 points. Members get early access to seasonal drops.</p>
+    <div class="cluster"><a class="btn btn--light" href="rewards.html">Rewards</a><a class="btn btn--outline-light" href="rewards.html#how">Learn</a></div></div>
+    <ul class="icon-list"><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.7l-5.9 3.1 1.2-6.5L2.5 9.7l6.6-.9z"/></svg>Earn 1 point for every ₱10</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7C10 4 7 4 7 6s3 1 5 1zm0 0c2-3 5-3 5-1s-3 1-5 1z"/></svg>Free drink on your birthday</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15zM5 19l8-8"/></svg>Exclusive seasonal offers</li></ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="mloc-h">
+  <div class="container split">
+    <div><span class="eyebrow">Locations</span><h2 id="mloc-h">Come sit with us for a while</h2><p class="lede">Our shops are built for staying. Fast wifi, comfortable chairs, and good light. Find the one closest to you.</p><div class="cluster"><a class="btn" href="index.html#stores">Stores</a><a class="btn btn--secondary" href="index.html#stores">Map</a></div></div>
+    <div class="map-art"><svg viewBox="0 0 400 320" role="img" aria-label="Illustrated map showing the three MUNI shops" preserveAspectRatio="xMidYMid slice">
+  <path d="M-10 230C70 205 130 270 210 238S340 150 410 175" stroke="#bcd4de" stroke-width="26" fill="none" opacity=".7"/>
+  <g stroke="var(--line)" stroke-width="12" stroke-linecap="round" fill="none"><path d="M20 40h360M20 120h360M60 10v300M170 10v300M290 10v300M20 280l360-60"/></g>
+  <g fill="var(--tile-tea-b)" opacity=".7"><rect x="75" y="55" width="80" height="50" rx="10"/><rect x="305" y="135" width="70" height="60" rx="10"/><rect x="185" y="190" width="90" height="60" rx="10"/></g>
+  <g fill="var(--accent)" stroke="var(--surface)" stroke-width="3"><path d="M110 110c0-14 20-14 20 0 0 9-10 20-10 20s-10-11-10-20z"/><path d="M230 52c0-14 20-14 20 0 0 9-10 20-10 20s-10-11-10-20z"/><path d="M330 214c0-14 20-14 20 0 0 9-10 20-10 20s-10-11-10-20z"/></g>
+  <g fill="var(--surface)"><circle cx="120" cy="104" r="4"/><circle cx="240" cy="46" r="4"/><circle cx="340" cy="208" r="4"/></g>
+</svg></div>
+  </div>
+</section>
+  </main>
+  
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="MUNI, home"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h18v7a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8v-7z"/><path d="M23 14h2a3.5 3.5 0 0 1 0 7h-2.5"/><path d="M11 3c-1.5 2 1.5 3 0 5M16 3c-1.5 2 1.5 3 0 5"/></svg><span>MUNI</span></a>
+        <p style="margin-top:.75rem;max-width:22rem">Good coffee should be easy to find and easy to order. Pull up a chair, we saved you a seat.</p>
+        <div class="comfort" role="group" aria-label="Comfort settings">
+          <button class="chip" type="button" data-theme-toggle aria-pressed="false">Evening mode</button>
+          <button class="chip" type="button" data-text-toggle aria-pressed="false">Larger text</button>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul class="footer-list">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="basket.html">Basket</a></li>
+          <li><a href="rewards.html">Rewards</a></li>
+          <li><a href="our-story.html">Our story</a></li>
+          <li><a href="account.html">My account</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Say hello</h2>
+        <ul class="footer-list">
+          <li><a href="mailto:help@muni.coffee">help@muni.coffee</a></li>
+          <li><a href="tel:+630000000000">+63 000 000 0000</a></li>
+          <li><span>123 Sample St, Philippines</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year>2026</span> MUNI. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a> · <a href="#">Cookie Settings</a></span>
+    </div>
+  </div>
+</footer>
+<div id="toast-region" role="status" aria-live="polite"></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
