@@ -1,10 +1,7 @@
 /* ==========================================================================
    MUNI — site script (no dependencies)
    Sections: 1 helpers · 2 menu data · 3 cart · 4 UI bits · 5 customizer
-             6 product lists · 7 forms/auth · 8 page controllers
-   NOTE: sign-in, orders and payment are stored in the browser only so the
-   whole flow can be clicked through. Swap the marked "BACKEND" spots for
-   real API calls before taking real orders or payments.
+   6 product lists · 7 forms/auth · 8 page controllers
    ========================================================================== */
 (() => {
   'use strict';
